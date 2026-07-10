@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600&display=swap');
+
+
+.reserva-page{
+  font-family:'Josefin Sans', sans-serif;
+  color:#4C403D;
+}
+
+/* ===== Hero con imagen de fondo ===== */
+.reserva-hero{
+  position:relative;
+  min-height:640px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:150px 20px;
+  background-position:center center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+
+.reserva-hero-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(20,15,10,0.45);
+}
+
+/* ===== Tarjeta con efecto vidrio esmerilado ===== */
+.reserva-card{
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:420px;
+  background:rgba(255,248,242,0.18);
+  border:1px solid rgba(255,255,255,0.35);
+  border-radius:18px;
+  padding:40px 35px;
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  box-shadow:0 25px 50px rgba(0,0,0,0.35);
+}
+
+.reserva-card h1{
+  text-align:center;
+  color:#FFFFFF;
+  font-size:1.9rem;
+  font-weight:400;
+  margin-bottom:28px;
+  text-shadow:0 3px 12px rgba(0,0,0,0.4);
+}
+
+/* ===== Formulario ===== */
+.reserva-form{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.form-row{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.form-row label{
+  flex:0 0 90px;
+  color:#FFFFFF;
+  font-size:0.95rem;
+  font-weight:400;
+  text-shadow:0 2px 8px rgba(0,0,0,0.3);
+}
+
+.form-row input,
+.form-row select{
+  flex:1;
+  border:none;
+  border-radius:8px;
+  padding:9px 12px;
+  font-family:'Josefin Sans', sans-serif;
+  font-size:0.95rem;
+  background:rgba(255,255,255,0.9);
+  color:#4C403D;
+  outline:none;
+  transition:.25s;
+}
+
+.form-row input:focus,
+.form-row select:focus{
+  background:#FFFFFF;
+  box-shadow:0 0 0 2px #B08A4E;
+}
+
+/* ===== Selector de mesa ===== */
+.mesa-row{
+  align-items:flex-start;
+  margin-top:6px;
+}
+
+.mesa-selector{
+  flex:1;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.mesa-btn{
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,0.6);
+  background:rgba(255,255,255,0.15);
+  color:#FFFFFF;
+  font-size:0.9rem;
+  font-family:'Josefin Sans', sans-serif;
+  cursor:pointer;
+  transition:.25s;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.mesa-btn:hover{
+  background:rgba(255,255,255,0.35);
+}
+
+.mesa-btn-active{
+  background:#B08A4E;
+  border-color:#B08A4E;
+  color:#FFFFFF;
+  font-weight:500;
+}
+
+/* ===== Botón Reservar ===== */
+.btn-reservar{
+  align-self:center;
+  margin-top:22px;
+}
+
+/* ===== Sección Información ===== */
+.reserva-info{
+  background:#FEF8F2;
+  padding:80px 0;
+  text-align:center;
+}
+.reserva-info h2{
+  font-size:2.4rem;
+  font-weight:300;
+  margin-bottom:22px;
+  color:#4C403D;
+}
+.reserva-info p{
+  max-width:650px;
+  margin:0 auto 12px;
+  font-size:1.1rem;
+  line-height:1.7;
+  font-weight:300;
+  color:#4C403D;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:600px){
+  .reserva-card{
+    padding:30px 22px;
+    max-width:100%;
+  }
+  .reserva-card h1{font-size:1.6rem;}
+
+  .form-row{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:6px;
+  }
+  .form-row label{flex:none;}
+  .form-row input,
+  .form-row select{
+    width:100%;
+  }
+
+  .mesa-row{flex-direction:column;}
+  .mesa-selector{width:100%;}
+
+  .reserva-info{padding:60px 20px;}
+  .reserva-info h2{font-size:1.9rem;}
+  .reserva-info p{font-size:1rem;}
+}

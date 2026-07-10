@@ -1,0 +1,190 @@
+.reporte-page {
+  background-color: #f3ede1;
+  min-height: 100vh;
+  padding: 24px 40px 100px;
+  font-family: "Segoe UI", sans-serif;
+  color: #3a2f22;
+}
+
+.reporte-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Filtro de fechas */
+.reporte-fechas-row {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.reporte-fecha-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.reporte-fecha-label {
+  font-weight: 600;
+}
+
+.reporte-fecha-input {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #d8cdb6;
+  background-color: #fff;
+  outline: none;
+}
+
+/* Secciones */
+.reporte-section {
+  margin-bottom: 28px;
+}
+
+.reporte-section-title {
+  background-color: #c9b98a;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px 10px 0 0;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Tarjetas de estadísticas (Resumen General) */
+.reporte-stats-grid {
+  background-color: #fff;
+  border: 1px solid #e5dcc8;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.reporte-stat-card {
+  background-color: #faf7f0;
+  border: 1px solid #ece4d2;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 2px 6px rgba(58, 47, 34, 0.06);
+}
+
+.reporte-stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #3a2f22;
+}
+
+.reporte-stat-label {
+  font-size: 13px;
+  color: #8a7a5c;
+}
+
+.reporte-stat-card.variant-confirmada .reporte-stat-value {
+  color: #2f6b3a;
+}
+
+.reporte-stat-card.variant-cancelada .reporte-stat-value {
+  color: #a4392e;
+}
+
+.reporte-stat-card.variant-pendiente .reporte-stat-value {
+  color: #8a6414;
+}
+
+/* Dos columnas: Plato / Mesa */
+.reporte-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.reporte-two-col .reporte-section {
+  margin-bottom: 0;
+}
+
+/* Tarjetas de información (plato, mesa, horario) */
+.reporte-info-card {
+  background-color: #fff;
+  border: 1px solid #e5dcc8;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 22px 24px;
+}
+
+.reporte-info-centrado {
+  text-align: center;
+}
+
+.reporte-info-nombre {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: #3a2f22;
+}
+
+.reporte-info-detalle {
+  font-size: 14px;
+  margin: 4px 0;
+  color: #6b5c42;
+}
+
+/* Lista de estadísticas adicionales */
+.reporte-lista {
+  background-color: #fff;
+  border: 1px solid #e5dcc8;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 22px 30px;
+  margin: 0;
+  list-style: disc;
+}
+
+.reporte-lista li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #3a2f22;
+}
+
+.reporte-lista li:last-child {
+  margin-bottom: 0;
+}
+
+/* Botón exportar */
+.reporte-exportar-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.reporte-btn-exportar {
+  background-color: #c9b98a;
+  border: none;
+  border-radius: 20px;
+  padding: 12px 36px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.reporte-btn-exportar:hover {
+  background-color: #bdac78;
+}
+
+@media (max-width: 700px) {
+  .reporte-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .reporte-two-col {
+    grid-template-columns: 1fr;
+  }
+}

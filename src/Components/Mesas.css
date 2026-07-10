@@ -1,0 +1,218 @@
+.mesas-page {
+  background-color: #f3ede1;
+  min-height: 100vh;
+  padding: 24px 40px 100px;
+  font-family: "Segoe UI", sans-serif;
+  color: #3a2f22;
+}
+
+.mesas-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.mesas-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.mesas-zona-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mesas-zona-label {
+  font-weight: 600;
+  color: #3a2f22;
+}
+
+.mesas-zona-select {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #d8cdb6;
+  background-color: #fff;
+  outline: none;
+  min-width: 160px;
+  cursor: pointer;
+  color: #3a2f22;
+}
+
+.mesas-btn-primary {
+  background-color: #e7d9ae;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 22px;
+  font-weight: 600;
+  color: #3a2f22;
+  cursor: pointer;
+}
+
+.mesas-btn-primary:hover {
+  background-color: #dcc98e;
+}
+
+.mesas-zona-titulo {
+  background-color: #c9b98a;
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 10px 10px 0 0;
+  margin-bottom: 0;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Grid de tarjetas */
+.mesas-grid {
+  background-color: #ffffff;
+  border: 1px solid #e5dcc8;
+  border-top: none;
+  padding: 28px;
+  border-radius: 0 0 10px 10px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  min-height: 120px;
+}
+
+.mesas-vacio {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #8a7a5c;
+  font-style: italic;
+}
+
+.mesa-card {
+  background-color: #faf7f0;
+  border: 1px solid #ece4d2;
+  border-radius: 12px;
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(58, 47, 34, 0.06);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+  min-height: 170px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.mesa-card:hover {
+  box-shadow: 0 4px 12px rgba(58, 47, 34, 0.12);
+  transform: translateY(-2px);
+}
+
+.mesa-card-header {
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 14px;
+  color: #3a2f22;
+}
+
+.mesa-card-body p {
+  margin: 6px 0;
+  font-size: 16px;
+  color: #6b5c42;
+}
+
+.mesa-card-estado {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.estado-libre {
+  background-color: #dcefdd;
+  color: #2f6b3a;
+}
+
+.estado-ocupada {
+  background-color: #f6d9d6;
+  color: #a4392e;
+}
+
+.estado-reserva {
+  background-color: #f6e6bd;
+  color: #8a6414;
+}
+
+.mesa-card-acciones {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.mesas-icon-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Paginación */
+.mesas-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8f4ea;
+  border: 1px solid #e5dcc8;
+  border-top: none;
+  padding: 12px 20px;
+  font-size: 14px;
+  color: #3a2f22;
+  font-weight: 600;
+}
+
+.mesas-pagination-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.mesas-page-arrow {
+  border: none;
+  background: transparent;
+  color: #3a2f22;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.mesas-page-arrow:disabled {
+  color: #b7ab8f;
+  cursor: not-allowed;
+}
+
+.mesas-page-number {
+  border: none;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  background-color: #fff;
+  color: #3a2f22;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.mesas-page-number.active {
+  background-color: #3a2f22;
+  color: #fff;
+}
+
+@media (max-width: 700px) {
+  .mesas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .mesas-grid {
+    grid-template-columns: 1fr;
+  }
+}

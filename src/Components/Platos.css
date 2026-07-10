@@ -1,0 +1,179 @@
+.platos-page {
+  background-color: #f3ede1;
+  min-height: 100vh;
+  padding: 24px 40px 100px;
+  font-family: "Segoe UI", sans-serif;
+  color: #3a2f22;
+}
+
+.platos-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.platos-title-bar {
+  background-color: #c9b98a;
+  color: #3a2f22;
+  text-align: center;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 1px;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+/* Fila superior: buscador + botones */
+.platos-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.platos-search-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.platos-search-label {
+  font-weight: 600;
+  color: #3a2f22;
+}
+
+.platos-search-input {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #d8cdb6;
+  background-color: #fff;
+  outline: none;
+  min-width: 220px;
+}
+
+.platos-top-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.platos-btn-primary {
+  background-color: #e7d9ae;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 22px;
+  font-weight: 600;
+  color: #3a2f22;
+  cursor: pointer;
+}
+
+.platos-btn-primary:hover {
+  background-color: #dcc98e;
+}
+
+/* Tabla */
+.platos-table-wrapper {
+  background-color: #fff;
+  border: 1px solid #e5dcc8;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.platos-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.platos-table thead tr {
+  background-color: #c9b98a;
+}
+
+.platos-table th {
+  text-align: left;
+  padding: 14px 18px;
+  font-size: 14px;
+  color: #3a2f22;
+  font-weight: 700;
+}
+
+.platos-table tbody tr:nth-child(even) {
+  background-color: #f2ede3;
+}
+
+.platos-table td {
+  padding: 14px 18px;
+  font-size: 14px;
+  color: #3a2f22;
+  border-bottom: 1px solid #ece4d2;
+}
+
+.estado-disponible {
+  color: #3f8f4f;
+  font-weight: 600;
+}
+
+.estado-agotado {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+.platos-acciones {
+  display: flex;
+  gap: 10px;
+}
+
+.platos-icon-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Paginación */
+.platos-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #c9b98a;
+  padding: 12px 20px;
+  font-size: 14px;
+  color: #3a2f22;
+  font-weight: 600;
+}
+
+.platos-pagination-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.platos-page-arrow {
+  border: none;
+  background: transparent;
+  color: #3a2f22;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.platos-page-arrow:disabled {
+  color: #b7ab8f;
+  cursor: not-allowed;
+}
+
+.platos-page-number {
+  border: none;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  background-color: #fff;
+  color: #3a2f22;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.platos-page-number.active {
+  background-color: #3a2f22;
+  color: #fff;
+}
